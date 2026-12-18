@@ -186,11 +186,11 @@ I'm **Onkar Shinde**, a **3rd-year Computer Science Engineering student** turnin
 <h3>🕒 Recently pushed</h3>
 <!-- recent_pushes starts -->
 
+- [data-science-journey](https://github.com/onkarshinde1/data-science-journey) — Learning Data Science and ML in public — code, notes and projects, day by day. · 2026-12-18
 - [resumePilot](https://github.com/onkarshinde1/resumePilot) — AI-powered resume builder that analyzes job descriptions and tailors resumes… · 2026-09-02
 - [python_practice](https://github.com/onkarshinde1/python_practice) — python tutorial practice files · 2026-07-22
 - [Java-DSA](https://github.com/onkarshinde1/Java-DSA) — Daily Practice JAVA DSA · 2026-05-22
 - [Real-time-WhiteBoard](https://github.com/onkarshinde1/Real-time-WhiteBoard) — 🎨 Interactive HTML5 whiteboard with pen, highlighter, eraser, and pointer… · 2026-03-29
-- [BookStore](https://github.com/onkarshinde1/BookStore) — A full-stack bookstore web application where users can browse free and paid… · 2026-02-17
 
 <!-- recent_pushes ends -->
 
