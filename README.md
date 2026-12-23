@@ -186,7 +186,7 @@ I'm **Onkar Shinde**, a **3rd-year Computer Science Engineering student** turnin
 <h3>🕒 Recently pushed</h3>
 <!-- recent_pushes starts -->
 
-- [data-science-journey](https://github.com/onkarshinde1/data-science-journey) — Learning Data Science and ML in public — code, notes and projects, day by day. · 2026-12-18
+- [data-science-journey](https://github.com/onkarshinde1/data-science-journey) — Learning Data Science and ML in public — code, notes and projects, day by day. · 2026-12-23
 - [resumePilot](https://github.com/onkarshinde1/resumePilot) — AI-powered resume builder that analyzes job descriptions and tailors resumes… · 2026-09-02
 - [python_practice](https://github.com/onkarshinde1/python_practice) — python tutorial practice files · 2026-07-22
 - [Java-DSA](https://github.com/onkarshinde1/Java-DSA) — Daily Practice JAVA DSA · 2026-05-22
