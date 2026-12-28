@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="310" viewBox="0 0 840 310" role="img" aria-label="Production AI Engineering Architecture: Hybrid RAG Pipeline, Agent and MCP Tool Loop, and Evals and Guardrails Scorecard.">
+<style>
+.flow{stroke-dasharray:5 6;animation:dash 1.2s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-22}}
+.pulse{animation:p 1.8s ease-in-out infinite}
+@keyframes p{0%,100%{opacity:1}50%{opacity:.3}}
+@media (prefers-reduced-motion:reduce){.flow,.pulse{animation:none}}
+</style>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+  <path d="M0,1 L9,5 L0,9 z" fill="#8b949e"/>
+</marker>
+</defs>
+
+<rect x=".5" y=".5" width="839" height="309" rx="14" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="28" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="700" fill="#8b949e" letter-spacing="1">PRODUCTION AI ARCHITECTURE · RAG · AGENTS + MCP · EVALS &amp; LLMOps</text>
+
+<!-- Track 1: Production RAG Pipeline (Month 4 · Ship #1) -->
+<text x="24" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" fill="#2dd4bf">01 · HYBRID-RAG PIPELINE (MONTH 4 · SHIP #1)</text>
+<line x1="118" y1="90" x2="720" y2="90" stroke="#14b8a6" stroke-width="1.6" stroke-opacity=".5" class="flow"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" text-anchor="middle">
+  <rect x="24" y="68" width="132" height="44" rx="9" fill="#161b22" stroke="#14b8a6" stroke-width="1.2"/>
+  <text x="90" y="88" font-size="11.5" font-weight="700" fill="#e6edf3">Docs + Query</text>
+  <text x="90" y="102" font-size="9.5" fill="#8b949e">PDF · code · wiki</text>
+
+  <rect x="184" y="68" width="132" height="44" rx="9" fill="#161b22" stroke="#14b8a6" stroke-width="1.2"/>
+  <text x="250" y="88" font-size="11.5" font-weight="700" fill="#e6edf3">Chunk &amp; Embed</text>
+  <text x="250" y="102" font-size="9.5" fill="#8b949e">Vector DB store</text>
+
+  <rect x="344" y="68" width="142" height="44" rx="9" fill="#161b22" stroke="#38bdf8" stroke-width="1.3"/>
+  <text x="415" y="88" font-size="11.5" font-weight="700" fill="#7dd3fc">Hybrid Search</text>
+  <text x="415" y="102" font-size="9.5" fill="#8b949e">keyword + semantic</text>
+
+  <rect x="514" y="68" width="126" height="44" rx="9" fill="#161b22" stroke="#14b8a6" stroke-width="1.2"/>
+  <text x="577" y="88" font-size="11.5" font-weight="700" fill="#e6edf3">Reranking</text>
+  <text x="577" y="102" font-size="9.5" fill="#8b949e">top relevant chunks</text>
+
+  <rect x="668" y="68" width="148" height="44" rx="9" fill="#2d1a00" stroke="#f59e0b" stroke-width="1.4"/>
+  <text x="742" y="88" font-size="11.5" font-weight="700" fill="#fcd34d">Answer + Citations</text>
+  <text x="742" y="102" font-size="9.5" fill="#f59e0b">verifiable sources</text>
+</g>
+<path d="M156 90 H182 M316 90 H342 M486 90 H512 M640 90 H666" stroke="#8b949e" stroke-width="1.3" marker-end="url(#arr)"/>
+
+<!-- Track 2: Agent + MCP Loop (Months 5-6 · Ship #2) -->
+<text x="24" y="148" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" fill="#fbbf24">02 · AI AGENT + MCP LOOP (MONTHS 5–6 · SHIP #2)</text>
+<line x1="118" y1="180" x2="720" y2="180" stroke="#f59e0b" stroke-width="1.6" stroke-opacity=".5" class="flow"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" text-anchor="middle">
+  <rect x="24" y="158" width="138" height="44" rx="9" fill="#2d1a00" stroke="#f59e0b" stroke-width="1.4"/>
+  <text x="93" y="178" font-size="11.5" font-weight="700" fill="#fcd34d">Goal / Task</text>
+  <text x="93" y="192" font-size="9.5" fill="#f59e0b">e.g. triage GitHub PRs</text>
+
+  <rect x="196" y="158" width="144" height="44" rx="9" fill="#161b22" stroke="#38bdf8" stroke-width="1.3"/>
+  <text x="268" y="178" font-size="11.5" font-weight="700" fill="#7dd3fc">Plan (LLM)</text>
+  <text x="268" y="192" font-size="9.5" fill="#8b949e">ReAct · Pydantic schema</text>
+
+  <rect x="374" y="158" width="152" height="44" rx="9" fill="#042f2e" stroke="#14b8a6" stroke-width="1.4"/>
+  <text x="450" y="178" font-size="11.5" font-weight="700" fill="#5eead4">Tool Use via MCP</text>
+  <text x="450" y="192" font-size="9.5" fill="#99f6e4">GitHub · SQL · APIs</text>
+
+  <rect x="560" y="158" width="124" height="44" rx="9" fill="#161b22" stroke="#a371f7" stroke-width="1.3"/>
+  <text x="622" y="178" font-size="11.5" font-weight="700" fill="#d2a8ff">Human Approval</text>
+  <text x="622" y="192" font-size="9.5" fill="#8b949e">risky actions gated</text>
+
+  <rect x="708" y="158" width="108" height="44" rx="9" fill="#161b22" stroke="#3fb950" stroke-width="1.3"/>
+  <text x="762" y="178" font-size="11.5" font-weight="700" fill="#7ee787">Observe</text>
+  <text x="762" y="192" font-size="9.5" fill="#8b949e">retry / max-steps</text>
+</g>
+<path d="M162 180 H194 M340 180 H372 M526 180 H558 M684 180 H706" stroke="#8b949e" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M762 202 V214 H268 V204" fill="none" stroke="#f59e0b" stroke-width="1.2" stroke-opacity=".55" stroke-dasharray="4 4" marker-end="url(#arr)"/>
+<text x="515" y="224" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#8b949e">↺ loop until goal met or max-step guard triggers</text>
+
+<!-- Track 3: Evals, Guardrails & Deployment (Months 7-8 · Ship #3) -->
+<text x="24" y="246" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" fill="#7ee787">03 · EVALS, GUARDRAILS &amp; DEPLOY (MONTHS 7–8 · SHIP #3)</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" text-anchor="middle">
+  <rect x="24" y="256" width="192" height="36" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="120" y="278" fill="#e6edf3">Golden Eval Set (50–100)</text>
+
+  <rect x="228" y="256" width="196" height="36" rx="8" fill="#161b22" stroke="#38bdf8" stroke-opacity=".7"/>
+  <text x="326" y="278" fill="#7dd3fc">DeepEval · Ragas · Judge</text>
+
+  <rect x="436" y="256" width="196" height="36" rx="8" fill="#161b22" stroke="#a371f7" stroke-opacity=".7"/>
+  <text x="534" y="278" fill="#d2a8ff">LangSmith · Phoenix · PII</text>
+
+  <rect x="644" y="256" width="172" height="36" rx="8" fill="#0f2a17" stroke="#3fb950" stroke-width="1.4"/>
+  <circle class="pulse" cx="662" cy="274" r="3.5" fill="#3fb950"/>
+  <text x="736" y="278" fill="#7ee787">FastAPI + Docker</text>
+</g>
+</svg>

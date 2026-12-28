@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="230" viewBox="0 0 840 230" role="img" aria-label="Animated Data Science Radar and Tech Constellation: Python, PyTorch, Scikit-learn, Pandas, SQL, NLP and LLMs, FastAPI and Docker.">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="230" viewBox="0 0 840 230" role="img" aria-label="Animated AI Engineering Radar: Python, SQL, PyTorch, LoRA, Scikit-learn, Pandas, Power BI, RAG, Agents, MCP, Evals, FastAPI, and Docker.">
 <style>
 .sweep{transform-box:fill-box;transform-origin:115px 115px;animation:rot 4.2s linear infinite}
 @keyframes rot{to{transform:rotate(360deg)}}
@@ -22,7 +22,7 @@
 </defs>
 
 <rect x=".5" y=".5" width="839" height="229" rx="14" fill="#0d1117" stroke="#30363d"/>
-<text x="22" y="26" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8b949e" letter-spacing="1">DATA SCIENCE RADAR · LIVE ML &amp; ANALYTICS CONSTELLATION</text>
+<text x="22" y="26" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8b949e" letter-spacing="1">AI ENGINEERING RADAR · DATA → MODELS → RAG → AGENTS → EVALS</text>
 
 <!-- Left: Animated Signal Radar -->
 <g transform="translate(24 12)">
@@ -62,22 +62,22 @@
     <text x="340" y="85" fill="#7dd3fc">Python · SQL</text>
 
     <rect x="282" y="148" width="116" height="34" rx="9" fill="#161b22" stroke="#f59e0b" stroke-width="1.5"/>
-    <text x="340" y="169" fill="#fcd34d">PyTorch · TF</text>
+    <text x="340" y="169" fill="#fcd34d">PyTorch · LoRA</text>
 
     <rect x="458" y="45" width="124" height="32" rx="9" fill="#161b22" stroke="#818cf8" stroke-width="1.4"/>
-    <text x="520" y="65" fill="#c7d2fe">Scikit-learn</text>
+    <text x="520" y="65" fill="#c7d2fe">Sklearn · XGB</text>
 
-    <rect x="448" y="102" width="144" height="36" rx="18" fill="#0f2942" stroke="#38bdf8" stroke-width="2" filter="url(#gl)"/>
-    <text x="520" y="124" fill="#ffffff">DATA CORE</text>
+    <rect x="448" y="102" width="144" height="36" rx="18" fill="#042f2e" stroke="#14b8a6" stroke-width="2" filter="url(#gl)"/>
+    <text x="520" y="124" fill="#ffffff">AI CORE</text>
 
     <rect x="458" y="164" width="124" height="32" rx="9" fill="#161b22" stroke="#a371f7" stroke-width="1.4"/>
-    <text x="520" y="184" fill="#d2a8ff">Pandas · NumPy</text>
+    <text x="520" y="184" fill="#d2a8ff">Pandas · BI</text>
 
     <rect x="656" y="60" width="136" height="34" rx="9" fill="#161b22" stroke="#58a6ff" stroke-width="1.4"/>
-    <text x="724" y="81" fill="#79c0ff">NLP · LLMs</text>
+    <text x="724" y="81" fill="#79c0ff">RAG · Agents</text>
 
     <rect x="656" y="150" width="136" height="34" rx="9" fill="#161b22" stroke="#3fb950" stroke-width="1.4"/>
-    <text x="724" y="171" fill="#7ee787">FastAPI · Docker</text>
+    <text x="724" y="171" fill="#7ee787">MCP · Evals</text>
   </g>
 </g>
 </svg>
