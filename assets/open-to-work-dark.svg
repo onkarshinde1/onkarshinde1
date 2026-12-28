@@ -18,12 +18,12 @@
 <circle cx="40" cy="42" r="7" fill="#3fb950"/>
 <text class="f" x="58" y="47" font-size="14" font-weight="800" letter-spacing="2" fill="#2dd4bf">OPEN TO AI &amp; DATA ROLES</text>
 <text class="f" x="58" y="47" dx="228" font-size="13" fill="#8b949e">· analyst · ml · genai · agent · ai engineer</text>
-<text class="f" x="32" y="84" font-size="24" font-weight="800" fill="#e6edf3">AI Engineer Path · Data → RAG → Agents → Ship</text>
+<text class="f" x="32" y="84" font-size="24" font-weight="800" fill="#e6edf3">AI Engineering · Data Science to Production AI</text>
 <g class="f" font-size="12" font-weight="600">
 <rect x="32" y="102" width="148" height="26" rx="13" fill="#042f2e" stroke="#14b8a6"/><text x="106" y="119" text-anchor="middle" fill="#5eead4">Python · SQL · Power BI</text>
-<rect x="188" y="102" width="154" height="26" rx="13" fill="#0c2240" stroke="#1f6feb"/><text x="265" y="119" text-anchor="middle" fill="#79c0ff">Sklearn · XGB · PyTorch</text>
-<rect x="350" y="102" width="136" height="26" rx="13" fill="#2d1a00" stroke="#f59e0b"/><text x="418" y="119" text-anchor="middle" fill="#fcd34d">RAG · Agents · MCP</text>
-<rect x="494" y="102" width="152" height="26" rx="13" fill="#0f2a17" stroke="#238636"/><text x="570" y="119" text-anchor="middle" fill="#7ee787">Evals · FastAPI · Docker</text>
+<rect x="188" y="102" width="154" height="26" rx="13" fill="#0c2240" stroke="#1f6feb"/><text x="265" y="119" text-anchor="middle" fill="#79c0ff">Sklearn · XGB · LightGBM</text>
+<rect x="350" y="102" width="146" height="26" rx="13" fill="#2d1a00" stroke="#f59e0b"/><text x="423" y="119" text-anchor="middle" fill="#fcd34d">PyTorch · RAG · Agents</text>
+<rect x="504" y="102" width="142" height="26" rx="13" fill="#0f2a17" stroke="#238636"/><text x="575" y="119" text-anchor="middle" fill="#7ee787">MCP · FastAPI · Docker</text>
 </g>
 <g transform="translate(695 36)" fill="#38bdf8">
 <rect class="bar" x="0" y="0" width="8" height="56" rx="4" style="animation-delay:0s"/>

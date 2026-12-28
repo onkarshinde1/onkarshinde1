@@ -65,7 +65,7 @@
     <text x="340" y="169" fill="#fcd34d">PyTorch · LoRA</text>
 
     <rect x="458" y="45" width="124" height="32" rx="9" fill="#161b22" stroke="#818cf8" stroke-width="1.4"/>
-    <text x="520" y="65" fill="#c7d2fe">Sklearn · XGB</text>
+    <text x="520" y="65" fill="#c7d2fe">XGB · LightGBM</text>
 
     <rect x="448" y="102" width="144" height="36" rx="18" fill="#042f2e" stroke="#14b8a6" stroke-width="2" filter="url(#gl)"/>
     <text x="520" y="124" fill="#ffffff">AI CORE</text>
