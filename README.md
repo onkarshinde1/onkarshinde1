@@ -19,7 +19,7 @@
 
 <!-- ⌨️ Animated Typing Tagline -->
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=14B8A6&center=true&vCenter=true&width=820&lines=%F0%9F%A7%A0+Data-Science-First+AI+Engineering;%F0%9F%93%8A+Python+%C2%B7+SQL+%C2%B7+Power+BI+%C2%B7+XGBoost+%C2%B7+LightGBM;%F0%9F%94%A5+PyTorch+%C2%B7+Transformers+%C2%B7+LoRA+%C2%B7+LLMs+%C2%B7+RAG;%F0%9F%A4%96+LangGraph+%C2%B7+MCP+%C2%B7+Harness+Engineering+%C2%B7+MLOps" alt="Data-Science-First AI Engineering; Python, SQL, Power BI, XGBoost, LightGBM; PyTorch, Transformers, LoRA, LLMs, RAG; LangGraph, MCP, Harness Engineering, MLOps"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=14B8A6&center=true&vCenter=true&width=820&lines=%F0%9F%A4%96+AI+Engineer+%C2%B7+Data%2C+ML%2C+GenAI+%26+Agentic+AI;%F0%9F%93%8A+Python+%C2%B7+SQL+%C2%B7+Power+BI+%C2%B7+XGBoost+%C2%B7+LightGBM;%F0%9F%94%A5+PyTorch+%C2%B7+Transformers+%C2%B7+LoRA+%C2%B7+LLMs+%C2%B7+RAG;%E2%9A%99%EF%B8%8F+LangGraph+%C2%B7+MCP+%C2%B7+Harness+Engineering+%C2%B7+MLOps" alt="AI Engineer: Data, ML, GenAI and Agentic AI; Python, SQL, Power BI, XGBoost, LightGBM; PyTorch, Transformers, LoRA, LLMs, RAG; LangGraph, MCP, Harness Engineering, MLOps"/>
 </div>
 
 <!-- 🔗 Links & Credentials -->
@@ -39,7 +39,7 @@
 
 <p align="center">
 <b>Focus:</b> Python · Maths &amp; Stats · SQL &amp; Power BI · Classical ML · Deep Learning · LLMs &amp; RAG · Agentic AI &amp; Harness Engineering · MLOps &amp; AgenticOps<br>
-<b>Based in:</b> Ahmednagar, India (IST) · Computer Science Engineering Student<br>
+<b>Based in:</b> Ahmednagar, India (IST) · Computer Science Engineering<br>
 <a href="mailto:onkarshinde499@gmail.com?subject=Connect%20with%20Onkar%20Shinde"><b>📫 onkarshinde499@gmail.com</b></a>
 </p>
 
@@ -54,7 +54,7 @@
 
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="30" alt=""/> About me</h2>
 
-I'm **Onkar Shinde**, a **Computer Science Engineering student** taking a **data-science-first approach to AI Engineering** — learning data, machine learning, and deep learning under the hood alongside modern LLMs, RAG, agentic systems, and production deployment.
+I'm **Onkar Shinde**, an **AI Engineer** working across data, machine learning, deep learning, LLMs, RAG, agentic systems, and production deployment — continuously sharpening and perfecting these skills through hands-on engineering.
 
 - 📊 **Data &amp; Classical ML:** Python, SQL, Power BI, NumPy, Pandas, Scikit-learn pipelines, XGBoost, LightGBM, and model evaluation
 - 🧠 **Deep Learning &amp; LLMs:** PyTorch, CNNs, Transformers &amp; Attention, tokenisation, Hugging Face fine-tuning, LoRA, and local models with Ollama
@@ -79,9 +79,9 @@ I'm **Onkar Shinde**, a **Computer Science Engineering student** taking a **data
   <img alt="" src="https://raw.githubusercontent.com/onkarshinde1/onkarshinde1/main/assets/divider-light.svg" width="100%">
 </picture>
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Books.png" width="32" alt=""/> What I'm Learning &amp; Know About</h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Books.png" width="32" alt=""/> Core Skills &amp; Technical Expertise</h2>
 
-<p align="center"><sub>A data-science-first stack — understanding models under the hood, not just calling APIs.</sub></p>
+<p align="center"><sub>Capabilities I know, build with, and continuously sharpen across the AI stack.</sub></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/onkarshinde1/onkarshinde1/main/assets/ai-pillars-dark.svg">
@@ -101,7 +101,7 @@ I'm **Onkar Shinde**, a **Computer Science Engineering student** taking a **data
 | **Shipping AI: Backend, MLOps &amp; AgenticOps** | FastAPI, PostgreSQL, Redis caching, Docker, GitHub Actions CI/CD, Render / HF Spaces / AWS / GCP / Azure, MLflow, LangSmith, Langfuse | Turning laptop demos into monitored, evaluated, production apps |
 
 <details>
-<summary><b>📖 Explore detailed topics across all 8 areas</b></summary>
+<summary><b>📖 Deep dive into my technical stack &amp; concepts</b></summary>
 <br>
 
 - **Python &amp; GitHub:** variables, control flow, loops, functions · lists, tuples, sets, dictionaries · JSON handling for LLM API responses · OOP (classes, objects, inheritance — how PyTorch &amp; LangChain are built) · file I/O &amp; modules · virtual environments · `async`/`await` · Git commits, branches, pushes, clean READMEs
@@ -168,7 +168,7 @@ I'm **Onkar Shinde**, a **Computer Science Engineering student** taking a **data
 | 🧩 **Algorithms &amp; DSA** | [LeetCode-Daily-Solutions-](https://github.com/onkarshinde1/LeetCode-Daily-Solutions-) | Algorithmic problem solving alongside [DSA-Patterns](https://github.com/onkarshinde1/DSA-Patterns) &amp; [Java-DSA](https://github.com/onkarshinde1/Java-DSA) |
 
 <details>
-<summary><b>🧪 Project ideas &amp; problem spaces I explore across these 8 areas</b></summary>
+<summary><b>🧪 Applied problem spaces I work on across these domains</b></summary>
 <br>
 
 - **Python &amp; CLI Automation:** terminal expense tracker (JSON) · public API weather/news summariser · file organiser bot

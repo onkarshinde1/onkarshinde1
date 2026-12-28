@@ -18,7 +18,7 @@
 <circle cx="40" cy="42" r="7" fill="#3fb950"/>
 <text class="f" x="58" y="47" font-size="14" font-weight="800" letter-spacing="2" fill="#2dd4bf">OPEN TO AI &amp; DATA ROLES</text>
 <text class="f" x="58" y="47" dx="228" font-size="13" fill="#8b949e">· analyst · ml · genai · agent · ai engineer</text>
-<text class="f" x="32" y="84" font-size="24" font-weight="800" fill="#e6edf3">AI Engineering · Data Science to Production AI</text>
+<text class="f" x="32" y="84" font-size="24" font-weight="800" fill="#e6edf3">AI Engineer · Data to Production AI</text>
 <g class="f" font-size="12" font-weight="600">
 <rect x="32" y="102" width="148" height="26" rx="13" fill="#042f2e" stroke="#14b8a6"/><text x="106" y="119" text-anchor="middle" fill="#5eead4">Python · SQL · Power BI</text>
 <rect x="188" y="102" width="154" height="26" rx="13" fill="#0c2240" stroke="#1f6feb"/><text x="265" y="119" text-anchor="middle" fill="#79c0ff">Sklearn · XGB · LightGBM</text>
